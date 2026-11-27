@@ -1,8 +1,8 @@
 # Sadik Emre Ikiz
 
-I’m a software engineer based in Berlin with an M.Sc. in Software Engineering, focused on applied AI. My main project is a rebuilt version of my master’s thesis system for financial document fraud detection, combining computer vision, OCR, accounting checks and LLM-assisted review in Python and PyTorch, with reproducible evaluation.
+I’m a software engineer based in Berlin with an M.Sc. in Software Engineering and experience in Python, TypeScript and C#/.NET. My work includes a financial document fraud detection system rebuilt from my master’s thesis, a live booking platform with an AI assistant, and an Outlook archiving add-in developed at Auvesta.
 
-My backend and full-stack experience includes Python/Django development at Softalya, a React and ASP.NET Core Outlook add-in at Auvesta, and Trysa, a live booking platform I built and operate with an AI concierge. I’m looking for AI engineering opportunities in Germany where I can bring this software development background to practical AI applications.
+Open to AI engineering, backend and full-stack software engineering roles across Germany, with flexibility to relocate.
 
 ## Selected work
 
